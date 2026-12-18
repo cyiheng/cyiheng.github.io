@@ -2,7 +2,7 @@ pass
 
 # 01_content check
 
-**Checked:** 18 December 2026. **Verdict:** pass for the approved public fact base; owner sign-off is still a separate release gate.
+**Checked:** 18 December 2026. **Verdict:** pass for the approved public fact base. The owner's sign-off was obtained before publication.
 
 ## Evidence
 
@@ -15,6 +15,6 @@ pass
 - `python scripts/validate.py` confirms the profile/publication/project/teaching shapes, the 5/9 counts, the single project, and the public-link inventory. The content-level check was rerun after the final content edits.
 - Open review points (for example, the final public sign-off and future CV-PDF decision) are recorded in the content audit and privacy checklist, not presented as facts.
 
-## Limit
+## Human gate
 
-The owner must still read and sign `docs/privacy-checklist.md`; this check does not replace that human gate.
+The owner read and approved `docs/privacy-checklist.md` before the initial publication on 18 December 2026. This automated check does not replace that gate; repeat the human review for any future content change.

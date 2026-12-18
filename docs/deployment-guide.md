@@ -2,9 +2,15 @@
 
 ## Status
 
-**Prepared, not executed.** The site exists locally and has been built and validated. No GitHub repository has been created, no commit has been pushed, and nothing is public. Remote publication requires Yiheng Cao's explicit approval.
+**Executed and live.** The site was built, validated, committed, pushed, and deployed with Yiheng Cao's approval on 18 December 2026.
 
-Intended public address: `https://cyiheng.github.io/` (the GitHub user-site repository `cyiheng.github.io`).
+- **Repository:** `https://github.com/cyiheng/cyiheng.github.io`
+- **Public address:** `https://cyiheng.github.io/`
+- **Initial commit:** `313c0fb` (`Initial academic website`)
+- **Successful Pages workflow:** run `50278973671` on 18 December 2026
+- **Live verification:** the home page and Publications page returned HTTP 200 after deployment.
+
+Future releases still require the owner's approval, a passing build/validator, and the privacy review recorded in `docs/privacy-checklist.md`.
 
 ## 1. Review gates before publishing
 
@@ -110,7 +116,7 @@ After the first successful deployment, visit `https://cyiheng.github.io/` and ch
 - the Contact links and the sitemap at `/sitemap.xml`;
 - the canonical URL and social image in page source.
 
-The site's validator checks internal links, metadata, and privacy before deployment. It does not check live third-party URLs, and it cannot replace a human visual and screen-reader check. If a page returns 404, first confirm that Pages is enabled and the workflow deployment succeeded.
+The site's validator checks internal links, metadata, and privacy before deployment. It does not check live third-party URLs, and it cannot replace a human visual and screen-reader check. After the initial deployment, the home and Publications pages were fetched successfully at the live URL. If a page returns 404, first confirm that Pages is enabled and the workflow deployment succeeded.
 
 ## 7. Updating the site later
 
@@ -158,4 +164,4 @@ Official references:
 - If a bad update is deployed, revert the offending commit on `main` and push; the workflow rebuilds the previous known-good content.
 - If private material is ever committed, treat the push as a disclosure: remove it, rotate any exposed credentials or personal data where applicable, and use GitHub's history-rewrite/support process. A later deletion does not erase caches, forks, or archives.
 - Never place the private source archive, unpublished drafts, grant applications, personal identification documents, or unapproved photographs in this repository.
-- The pre-publication privacy checklist is in `docs/privacy-checklist.md`.
+- The privacy checklist is in `docs/privacy-checklist.md`.

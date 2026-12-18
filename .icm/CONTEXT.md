@@ -2,7 +2,7 @@
 
 ## Job
 
-Turn an approved, source-verified academic profile into a maintainable public website, check every stage, and prepare deployment without publishing it. The project root is the deliverable; this sidecar records the route and the evidence.
+Turn an approved, source-verified academic profile into a maintainable public website, check every stage, and publish it with the owner's approval. The project root is the deliverable; this sidecar records the route and the evidence.
 
 ## Form
 
@@ -19,10 +19,10 @@ The stage outputs live in their natural homes (`data/`, `docs/`, generated pages
 
 | Stage | Contract | Primary outputs | State |
 | --- | --- | --- | --- |
-| 01 Content | [01_content/CONTEXT.md](01_content/CONTEXT.md) | [content audit](../docs/content-audit.md), four [data](../data/) files | Complete, release-gate review pending |
+| 01 Content | [01_content/CONTEXT.md](01_content/CONTEXT.md) | [content audit](../docs/content-audit.md), four [data](../data/) files | Complete; owner approved publication |
 | 02 Build | [02_build/CONTEXT.md](02_build/CONTEXT.md) | Generated pages, sitemap, robots, `.nojekyll`, `dist/` | Complete; run `scripts/build.py` after any source edit |
-| 03 QA | [03_qa/CONTEXT.md](03_qa/CONTEXT.md) | Validation results, QA evidence, privacy notes | Static checks complete; human browser review pending |
-| 04 Deploy | [04_deploy/CONTEXT.md](04_deploy/CONTEXT.md) | Workflow, deployment guide; later a public repo | Prepared only; **not executed** |
+| 03 QA | [03_qa/CONTEXT.md](03_qa/CONTEXT.md) | Validation results, QA evidence, privacy notes | Static checks pass; owner approved initial publication; headless-browser limitation recorded |
+| 04 Deploy | [04_deploy/CONTEXT.md](04_deploy/CONTEXT.md) | Workflow, deployment guide, public repository | Complete; live at `https://cyiheng.github.io/` via workflow `50278973671` |
 
 ## Source of truth
 
@@ -57,4 +57,4 @@ python scripts/build.py --output dist
 
 ## State and next action
 
-As of **18 December 2026**: the owner's corrections were incorporated — broader research framing, a reduced hero name, a chibi quick-navigation guide from the approved GitHub avatar, and removal of all public recognition/awards content. Content, build, and static QA are complete; the final internal build and `python scripts/validate.py` pass with 0 errors and 0 warnings. Deployment is prepared but not executed. No GitHub repository exists and nothing has been pushed. The remaining human gate is the owner's review/sign-off in `docs/privacy-checklist.md` and a real-browser visual/keyboard review. See [04_deploy/check.md](04_deploy/check.md).
+As of **18 December 2026**: the owner's corrections were incorporated — broader research framing, a reduced hero name, a chibi quick-navigation guide from the approved GitHub avatar, and removal of all public recognition/awards content. Content, build, and static QA are complete; the final internal build and `python scripts/validate.py` pass with 0 errors and 0 warnings. The owner approved publication, the public repository `https://github.com/cyiheng/cyiheng.github.io` was created, and the initial commit `313c0fb` was pushed. Workflow run `50278973671` succeeded and the site is live at `https://cyiheng.github.io/`. The automated environment still cannot capture browser screenshots, so future layout/theme changes should receive a real-browser visual and keyboard review. Next action for updates: edit `data/` and/or `templates/`, rebuild, validate, then commit and push. See [04_deploy/check.md](04_deploy/check.md).

@@ -2,9 +2,10 @@
 
 A complete, lightweight personal academic website for **Yiheng Cao**, Assistant Professor at the Academy of Artificial Intelligence and Advanced Technology, Xi'an Jiaotong-Liverpool University, and member of the AI for Intelligent Healthcare and Biomedicine (AIHB) Research Centre.
 
-The site is built from Yiheng's actual academic records. It is a **local, reviewed deliverable**: it has been built and validated, but it has **not** been committed to a GitHub repository, made public, or published.
+The site is built from Yiheng's actual academic records. It is **live**, built and validated, and published through GitHub Pages after the owner's approval.
 
-- **Planned public URL:** `https://cyiheng.github.io/`
+- **Public URL:** `https://cyiheng.github.io/`
+- **Public repository:** `https://github.com/cyiheng/cyiheng.github.io`
 - **Primary hosting:** GitHub Pages (free)
 - **Alternative assessed:** pCloud — static HTML is possible, but it is not recommended as the primary host (see `docs/deployment-guide.md`)
 - **Status date:** 18 December 2026
@@ -18,7 +19,7 @@ The site is built from Yiheng's actual academic records. It is a **local, review
 - A small chibi quick-navigation guide based on the owner's GitHub avatar, rendered as a native disclosure menu and usable without JavaScript.
 - Content separated from presentation: structured JSON data, HTML templates, and a dependency-free build script.
 - A GitHub Pages workflow that rebuilds, validates, and deploys only a minimal `dist/` folder.
-- A content audit, design rationale, deployment guide, maintenance guide, and a pre-publication privacy checklist.
+- A content audit, design rationale, deployment guide, maintenance guide, and a privacy checklist.
 
 The site intentionally contains **no invented affiliations, publications, degrees, projects, or collaborators**. Only published papers are listed. The planned 2027 XJTLU teaching module and unapproved collaboration details were excluded at the owner's request.
 
@@ -149,7 +150,7 @@ The validator checks, among other things:
 
 Contrast was also calculated for the central theme pairs: light body 14.83:1, light muted 5.08:1, light accent 8.52:1; dark body 14.46:1, dark muted 7.52:1, dark accent 6.93:1. These exceed 4.5:1.
 
-**QA limitation:** the build environment could not launch a headless browser (a sandbox-related `OpenProcess`/`mojo` access-denied error), so this build has not been visually screenshot-tested or fully screen-reader tested. The static checks pass, and contrast was calculated, but a human browser review is still required before publication. The limitation is recorded in `docs/privacy-checklist.md` and `.icm/03_qa/`.
+**QA limitation:** the build environment could not launch a headless browser (a sandbox-related `OpenProcess`/`mojo` access-denied error), so this build has not been screenshot-tested or fully screen-reader tested. The static checks pass, contrast was calculated, and the owner approved the initial publication. A real-browser visual and keyboard review is still recommended for future changes. The limitation is recorded in `docs/privacy-checklist.md` and `.icm/03_qa/`.
 
 ## 7. Privacy and source material
 
@@ -161,9 +162,9 @@ The local private source archive (CV, thesis, reports, grant applications, publi
 - `downloads/` contains only its README.
 - No analytics, tracking pixels, remote fonts, iframes, forms, or comments are loaded.
 - The only browser storage is the theme preference (`localStorage` key `theme`).
-- The site does not create a public repository or publish anything by itself.
+- The site has no backend, credentials, or publishing code; publication was performed separately with the owner's approval and a manual push to GitHub.
 
-Before any publication, the owner must complete [`docs/privacy-checklist.md`](docs/privacy-checklist.md). The validator is a guard, not a substitute for the owner's review.
+The owner approved publication on 18 December 2026 and the completed [`docs/privacy-checklist.md`](docs/privacy-checklist.md) records that sign-off. The validator is a guard, not a substitute for review before future changes.
 
 ## 8. Deployment
 
@@ -175,7 +176,7 @@ The short version (full detail in [`docs/deployment-guide.md`](docs/deployment-g
 4. In **Settings → Pages**, set **Source** to **GitHub Actions**.
 5. The included workflow rebuilds, validates, and deploys `dist/` to `https://cyiheng.github.io/`.
 
-The workflow runs on pushes to `main` and can be started manually. It requests only `contents: read`, `pages: write`, and `id-token: write`. No repository has been created or pushed yet. If Pages is not enabled, the first deploy may fail; enable it and re-run. A branch-deployment alternative and custom-domain steps (including DNS records, CNAME, updating `site.url`, and enforcing HTTPS) are in the deployment guide.
+The workflow runs on pushes to `main` and can be started manually. It requests only `contents: read`, `pages: write`, and `id-token: write`. The initial deployment succeeded in workflow run **50278973671** on 18 December 2026 and the site is live at `https://cyiheng.github.io/`. A branch-deployment alternative and custom-domain steps (including DNS records, CNAME, updating `site.url`, and enforcing HTTPS) are in the deployment guide.
 
 ## 9. Design
 
@@ -195,7 +196,7 @@ Full rationale and trade-offs: [`docs/design-decisions.md`](docs/design-decision
 - No downloadable CV PDF is present; the CV is an online page.
 - No dedicated Projects page; one verified project is shown on Research and CV.
 - No publication year/type filter; 5 first-author + 9 co-authored items remain scannable.
-- A real-browser visual/accessibility review and a final live-link click-through are still required.
+- The automated environment still cannot capture screenshots or run a screen-reader audit; a real-browser visual/accessibility review is recommended for future changes. The owner approved the initial publication.
 - No XJTLU individual staff page was verified, so none is linked.
 - The Google Scholar link uses the owner-provided `hl=fr` parameter.
 - AgentQC is a workshop paper without a DOI; its official MICCAI satellite page and OpenReview record are used.

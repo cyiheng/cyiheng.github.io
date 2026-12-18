@@ -120,14 +120,14 @@ The following was not published:
 
 The project validator is configured to block common document/archive formats and scans the public text for unexpected email addresses, mobile-number patterns, and local absolute paths.
 
-## 6. Open review points
+## 6. Review points and publication record
 
-1. The user should re-read the rendered pages before publication and confirm the public email, current role, and profile links.
+1. The owner approved publication on 18 December 2026. The public email, current role, and profile links are based on owner-confirmed information.
 2. No approved professional photograph or public CV PDF is present. The chibi avatar is approved only as a quick-navigation illustration, not as a portrait. A later portrait or CV addition needs explicit approval and a copyright/privacy check.
 3. No individual XJTLU staff profile was found. AIAT and AIHB official pages are the affiliation references.
-4. External links were checked against DOI/publisher records and web search. A direct browser/network link crawl was not available in this environment; the shell's outbound connection failed. A final link check should be done by the owner after publication or through the GitHub Actions environment.
-5. The reduced hero name and the chibi quick-navigation menu still need a real-browser visual and keyboard review; the environment could not launch a headless browser.
-6. The website has not been published, pushed, or added to a public repository.
+4. External links were checked against DOI/publisher records and web search. A direct browser/network link crawl was not available in this environment; the shell's outbound connection failed. The live home and Publications pages were fetched successfully on 18 December 2026; a full link click-through by the owner remains useful.
+5. The reduced hero name and the chibi quick-navigation menu were approved for the initial publication. The environment could not launch a headless browser, so no screenshot-based visual review was recorded; future layout changes should get a browser review.
+6. Published on 18 December 2026 at `https://cyiheng.github.io/` from `https://github.com/cyiheng/cyiheng.github.io`. The successful Pages workflow was run `50278973671`.
 
 ## 7. Source-handling note
 

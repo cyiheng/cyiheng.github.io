@@ -2,7 +2,7 @@ pass
 
 # 03_qa check
 
-**Checked:** 18 December 2026. **Verdict:** pass for static/automated QA. A real-browser visual, keyboard, and screen-reader review remains a pre-publication gate.
+**Checked:** 18 December 2026. **Verdict:** pass for static/automated QA. The owner accepted this limit and approved publication on 18 December 2026; a real-browser visual, keyboard, and screen-reader review remains a recommended follow-up and was not performed.
 
 ## Evidence
 
@@ -17,8 +17,9 @@ pass
 - `.gitignore` excludes generated `dist/`, environments, caches, IDE files, and private-material patterns. `.nojekyll` is an empty marker.
 - Post-build script checks: `node --check assets/js/site.js` passed; all 8 generated pages include the mascot; no generated page contains the old “Best Student”/“nominee” recognition text; every navigation page has exactly two `aria-current="page"` markers (primary plus quick navigation).
 - The 404 page is complete and includes navigation back to the home page. The generated pages contain no recognition/awards content; the primary and quick navigation both mark the current page.
-- QA limitations are recorded rather than hidden: headless Chrome/Edge could not start in this environment (mojo/crashpad access denied), so no screenshot-based visual comparison or automated browser keyboard/screen-reader run was performed. Desktop/mobile visual review, keyboard traversal, and a screen-reader smoke test must be done by the owner before publication.
+- QA limitations are recorded rather than hidden: headless Chrome/Edge could not start in this environment (mojo/crashpad access denied), so no screenshot-based visual comparison or automated browser keyboard/screen-reader run was performed. Desktop/mobile visual review, keyboard traversal, and a screen-reader smoke test were **not** performed.
+- The owner reviewed the static evidence, accepted the limitation, and approved publication on 18 December 2026. The site was deployed the same day.
 
 ## Follow-up gate
 
-`docs/privacy-checklist.md` remains **unsigned / not approved**. Publication must wait for the owner's explicit approval.
+`docs/privacy-checklist.md` was approved; the site is published. The browser-review limitation is disclosed and remains a recommended follow-up for any future redesign. Reproduce this QA stage after each content or design change.

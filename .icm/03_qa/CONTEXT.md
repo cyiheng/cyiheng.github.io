@@ -26,15 +26,15 @@ Verify that the generated site is internally coherent, accessible within static 
 
 - `check.md` with the pass/fail verdict and evidence.
 - Any required fixes to templates, data, styles, scripts, or docs.
-- QA limitation notes (currently: headless browser unavailable; manual browser review pending).
+- QA limitation notes (headless browser unavailable; manual browser review not performed; the owner accepted static QA and approved publication on 18 December 2026).
 
 ## Check
 
-A stage passes when the validator returns **PASS**, internal links resolve, required metadata and deployment files are present, privacy guardrails pass, and no unresolved contradiction remains. A real-browser keyboard/visual check remains a pre-publication gate; it has not been completed in this environment.
+A stage passes when the validator returns **PASS**, internal links resolve, required metadata and deployment files are present, privacy guardrails pass, and no unresolved contradiction remains. The owner accepted static QA and approved publication on 18 December 2026; a real-browser keyboard/visual check was not completed and remains a recommended follow-up, not a claimed test.
 
 ## Guardrails
 
 - Do not claim visual, mobile, or screen-reader testing that did not happen.
 - Do not silence validator errors; fix them or record a specific, human-reviewable exception.
 - Do not add dependencies to make a test pass.
-- The validator's privacy scan is a guard, not the complete privacy review; the owner must still sign `docs/privacy-checklist.md`.
+- The validator's privacy scan is a guard, not the complete privacy review. The owner signed the release checklist before publication; repeat that human gate for any future public change.

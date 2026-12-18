@@ -2,7 +2,7 @@
 
 ## 1. Brief
 
-The site is a personal academic portfolio for Yiheng Cao, an Assistant Professor at Xi'an Jiaotong-Liverpool University. It must be credible, readable, maintainable, free to host on GitHub Pages, and strictly limited to verified information. It must not expose the private source archive. The site is currently a reviewed local deliverable: it has not been pushed or published.
+The site is a personal academic portfolio for Yiheng Cao, an Assistant Professor at Xi'an Jiaotong-Liverpool University. It must be credible, readable, maintainable, free to host on GitHub Pages, and strictly limited to verified information. It must not expose the private source archive. The reviewed site was published on 18 December 2026 at `https://cyiheng.github.io/`, from the public repository `https://github.com/cyiheng/cyiheng.github.io`.
 
 ## 2. Architecture
 

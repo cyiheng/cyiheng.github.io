@@ -31,7 +31,7 @@ Establish what may be said publicly about Yiheng Cao, where each fact came from,
 
 ## Check
 
-`check.md` must say `pass` only when every public fact is supported by a source and the data passes the validator. The owner's final sign-off remains a separate gate in `docs/privacy-checklist.md`.
+`check.md` must say `pass` only when every public fact is supported by a source and the data passes the validator. The owner's final sign-off was completed in `docs/privacy-checklist.md` before publication; repeat that human gate for any future public change.
 
 ## Guardrails
 
