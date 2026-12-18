@@ -1,0 +1,134 @@
+{
+  "site": {
+    "url": "https://cyiheng.github.io/",
+    "name": "Yiheng Cao",
+    "title": "Yiheng Cao — Academic Website",
+    "description": "Yiheng Cao is an Assistant Professor at Xi'an Jiaotong-Liverpool University, working across generative AI, foundation models, 3D vision, and medical imaging.",
+    "last_updated": "December 2026",
+    "locale": "en"
+  },
+  "name": "Yiheng Cao",
+  "name_zh": "曹毅恒",
+  "position": "Assistant Professor",
+  "affiliation": {
+    "university": "Xi'an Jiaotong-Liverpool University",
+    "unit": "Academy of Artificial Intelligence and Advanced Technology",
+    "centre": "AI for Intelligent Healthcare and Biomedicine (AIHB) Research Centre",
+    "location": "Suzhou, China",
+    "start": "November 2026"
+  },
+  "email": "yiheng.cao@xjtlu.edu.cn",
+  "focus": "Generative AI for medical imaging",
+  "bio_short": "I am an Assistant Professor at the Academy of Artificial Intelligence and Advanced Technology, Xi'an Jiaotong-Liverpool University, and a member of the AI for Intelligent Healthcare and Biomedicine (AIHB) Research Centre. My research spans generative AI, foundation models, 3D reconstruction, and trustworthy machine learning for medical imaging. I welcome new problems and collaborations.",
+  "bio": [
+    "I am an Assistant Professor at the Academy of Artificial Intelligence and Advanced Technology, Xi'an Jiaotong-Liverpool University, where I am also a member of the AI for Intelligent Healthcare and Biomedicine (AIHB) Research Centre. I joined XJTLU in November 2026 after a postdoctoral appointment at the Suzhou Institute of Biomedical Engineering and Technology, Chinese Academy of Sciences.",
+    "My research sits at the intersection of generative modelling, medical imaging, and clinical translation. I work across generative image and motion synthesis, foundation models for segmentation and classification, 3D reconstruction and visualisation, and the evaluation of AI in clinical settings. A common aim is to make models controllable, efficient, and useful with routine clinical data. I received my PhD in Medical Information and Image Analysis from Université de Bretagne Occidentale (LaTIM) in February 2024."
+  ],
+  "research_statement": "My research develops generative AI, foundation models, and related machine learning methods for medical imaging. I am interested in how we can learn useful representations of anatomy, dynamics, and image formation from routine clinical data; how to make synthesis and generation controllable, anatomically consistent, and efficient; and how to evaluate models rigorously for downstream use. Current work spans controllable 4D synthesis, foundation models for segmentation and classification, 3D reconstruction and visualisation, and clinically grounded evaluation. I welcome new directions and collaborations.",
+  "research_interests": [
+    "Generative AI and diffusion models",
+    "Foundation models and representation learning",
+    "3D/4D reconstruction and visualisation",
+    "Controllable synthesis and motion modelling",
+    "Trustworthy evaluation and clinical translation"
+  ],
+  "research_directions": [
+    {
+      "title": "Generative modelling and controllable synthesis",
+      "description": "Developing generative models for medical images and motion, including controllable 4D synthesis, with an emphasis on anatomical consistency and temporal coherence."
+    },
+    {
+      "title": "Foundation models and 3D vision",
+      "description": "Learning general-purpose representations for segmentation and classification, and building efficient 3D reconstruction and visualisation methods — from foundation models to Gaussian splatting and volume rendering."
+    },
+    {
+      "title": "Evaluation and clinical translation",
+      "description": "Assessing medical AI beyond aggregate accuracy — including reliability, anatomical and temporal consistency, and downstream clinical utility — so that methods can be evaluated and adopted responsibly."
+    }
+  ],
+  "education": [
+    {
+      "degree": "PhD in Medical Information and Image Analysis",
+      "institution": "Université de Bretagne Occidentale (LaTIM)",
+      "location": "Brest, France",
+      "start": "October 2020",
+      "end": "February 2024",
+      "thesis": "Apprentissage génératif pour la synthèse d'images médicales dynamiques 4D",
+      "thesis_en": "Generative learning for 4D dynamic medical image synthesis",
+      "supervisors": "Dimitris Visvikis and Vincent Jaouen"
+    },
+    {
+      "degree": "Engineer–Master's Integrated Programme, Biotechnology and e-Health",
+      "institution": "ESIEE Paris",
+      "location": "Paris, France",
+      "start": "September 2014",
+      "end": "January 2020",
+      "note": "Engineering degree programme"
+    },
+    {
+      "degree": "Exchange Programme, Software Engineering",
+      "institution": "Beijing Jiaotong University",
+      "location": "Beijing, China",
+      "start": "September 2018",
+      "end": "June 2019"
+    },
+    {
+      "degree": "University Exchange Programme",
+      "institution": "Nanyang Polytechnic",
+      "location": "Singapore",
+      "start": "May 2018",
+      "end": "August 2018"
+    }
+  ],
+  "appointments": [
+    {
+      "role": "Assistant Professor",
+      "organisation": "Xi'an Jiaotong-Liverpool University",
+      "unit": "Academy of Artificial Intelligence and Advanced Technology",
+      "location": "Suzhou, China",
+      "start": "November 2026",
+      "end": "Present"
+    },
+    {
+      "role": "Postdoctoral Researcher",
+      "organisation": "Suzhou Institute of Biomedical Engineering and Technology, Chinese Academy of Sciences",
+      "location": "Suzhou, China",
+      "start": "January 2025",
+      "end": "October 2026"
+    },
+    {
+      "role": "Robotics Research",
+      "organisation": "Maye Enterprise",
+      "location": "France",
+      "start": "December 2023",
+      "end": "October 2024"
+    },
+    {
+      "role": "Data Analysis Intern",
+      "organisation": "Clinical Trials Unit, First Affiliated Hospital of Sun Yat-sen University",
+      "location": "Guangzhou, China",
+      "start": "July 2019",
+      "end": "December 2019"
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/cyiheng",
+      "handle": "cyiheng",
+      "icon": "github"
+    },
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=V5PQ5LAAAAAJ&hl=fr",
+      "handle": "Citation profile",
+      "icon": "scholar"
+    },
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0009-0001-5271-0894",
+      "handle": "0009-0001-5271-0894",
+      "icon": "orcid"
+    }
+  ]
+}

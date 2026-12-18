@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{page_title}}</title>
+  <meta name="description" content="{{page_description}}">
+  <meta name="author" content="Yiheng Cao">
+  <link rel="canonical" href="{{canonical}}">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="{{site_name}}">
+  <meta property="og:title" content="{{og_title}}">
+  <meta property="og:description" content="{{page_description}}">
+  <meta property="og:url" content="{{canonical}}">
+  <meta property="og:image" content="{{og_image}}">
+  <meta property="og:image:alt" content="Yiheng Cao, Assistant Professor at Xi'an Jiaotong-Liverpool University">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{og_title}}">
+  <meta name="twitter:description" content="{{page_description}}">
+  <meta name="twitter:image" content="{{og_image}}">
+  <meta name="theme-color" content="#f8f5ef" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121415" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="{{prefix}}assets/icons/favicon.svg" type="image/svg+xml">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.remove('no-js');
+      root.classList.add('js');
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'light' || saved === 'dark') root.dataset.theme = saved;
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="{{prefix}}assets/css/style.css">
+  {{json_ld}}
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  {{header}}
+  <main id="main" tabindex="-1">
+    {{content}}
+  </main>
+  {{footer}}
+  {{mascot}}
+  <script src="{{prefix}}assets/js/site.js" defer></script>
+</body>
+</html>

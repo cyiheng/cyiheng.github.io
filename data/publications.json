@@ -1,0 +1,369 @@
+{
+  "last_updated": "December 2026",
+  "counts": {
+    "first_author": 5,
+    "co_author": 9
+  },
+  "first_author": [
+    {
+      "id": "miccai-2026-cardiac",
+      "title": "Anatomy-Guided Residual Motion Diffusion for Controllable 4D Cardiac MRI Synthesis",
+      "authors": [
+        "Y. Cao",
+        "G. Andrade-Miranda",
+        "J. Zhang",
+        "L. Zhao",
+        "X. Gao"
+      ],
+      "self_index": 0,
+      "venue": "MICCAI 2026",
+      "venue_short": "MICCAI",
+      "details": "Lecture Notes in Computer Science, pp. 14–24",
+      "type": "conference",
+      "year": 2026,
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1007/978-3-032-38189-7_2"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/cyiheng/4DCardiacMRISynthesis"
+        },
+        {
+          "label": "Open access",
+          "url": "https://papers.miccai.org/miccai-2026/0060-Paper3003.html"
+        }
+      ]
+    },
+    {
+      "id": "isbi-2026-cine",
+      "title": "Temporally Consistent and Controllable Video Generation of 2D Cine CMR via Latent Space Motion Modeling",
+      "authors": [
+        "Y. Cao",
+        "G. Andrade-Miranda",
+        "J. Zhang",
+        "G. Sallé",
+        "X. Gao"
+      ],
+      "self_index": 0,
+      "venue": "IEEE International Symposium on Biomedical Imaging (ISBI)",
+      "venue_short": "IEEE ISBI",
+      "details": "London, United Kingdom, pp. 1–4",
+      "type": "conference",
+      "year": 2026,
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1109/ISBI61048.2026.11515893"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/cyiheng/TextToCine2DMRI"
+        },
+        {
+          "label": "HAL",
+          "url": "https://hal.science/hal-05558722v1"
+        }
+      ]
+    },
+    {
+      "id": "pmb-2024-ct",
+      "title": "CT respiratory motion synthesis using joint supervised and adversarial learning",
+      "authors": [
+        "Y. Cao",
+        "V. Bourbonne",
+        "F. Lucia",
+        "U. Schick",
+        "J. Bert",
+        "V. Jaouen",
+        "D. Visvikis"
+      ],
+      "self_index": 0,
+      "venue": "Physics in Medicine & Biology",
+      "venue_short": "Phys. Med. Biol.",
+      "details": "69(9), 095001",
+      "type": "journal",
+      "year": 2024,
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1088/1361-6560/ad388a"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/cyiheng/Dynagan"
+        }
+      ]
+    },
+    {
+      "id": "nssmic-2022-4dct",
+      "title": "Patient-specific 4DCT respiratory motion synthesis using tumor-aware GANs",
+      "authors": [
+        "Y. Cao",
+        "V. Jaouen",
+        "V. Bourbonne",
+        "F. Lucia",
+        "N. Boussion",
+        "U. Schick",
+        "J. Bert",
+        "D. Visvikis"
+      ],
+      "self_index": 0,
+      "venue": "IEEE Nuclear Science Symposium and Medical Imaging Conference (NSS/MIC)",
+      "venue_short": "IEEE NSS/MIC",
+      "details": "Milan, Italy · Poster",
+      "type": "conference",
+      "year": 2022,
+      "links": [
+        {
+          "label": "HAL",
+          "url": "https://hal.science/hal-03811270v1"
+        }
+      ]
+    },
+    {
+      "id": "nssmic-2021-respiratory",
+      "title": "Image and volume conditioning for respiratory motion synthesis using GANs",
+      "authors": [
+        "Y. Cao",
+        "V. Jaouen",
+        "V. Bourbonne",
+        "N. Boussion",
+        "U. Schick",
+        "J. Bert",
+        "D. Visvikis"
+      ],
+      "self_index": 0,
+      "venue": "IEEE Nuclear Science Symposium and Medical Imaging Conference (NSS/MIC)",
+      "venue_short": "IEEE NSS/MIC",
+      "details": "Virtual, Japan · Oral",
+      "type": "conference",
+      "year": 2021,
+      "links": [
+        {
+          "label": "HAL",
+          "url": "https://hal.science/hal-03658055v1"
+        }
+      ]
+    }
+  ],
+  "co_author": [
+    {
+      "id": "agentqc-2026",
+      "title": "AgentQC: Policy-Constrained Agentic Assessment of Task-Aware Reliability in Medical Imaging Datasets",
+      "authors": [
+        "G. Andrade-Miranda",
+        "Y. Cao",
+        "T. Collet",
+        "P. J. Soto Vega"
+      ],
+      "self_index": 1,
+      "venue": "MICCAI 2026 Satellite Events — Workshops and Challenges",
+      "venue_short": "MICCAI Workshop",
+      "details": "Workshop paper",
+      "type": "conference",
+      "year": 2026,
+      "links": [
+        {
+          "label": "Open access",
+          "url": "https://papers.miccai.org/miccai-2026-sat/MedAgent_028.html"
+        },
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=kXMPfs8X8q"
+        }
+      ]
+    },
+    {
+      "id": "tbme-2026-bdfm",
+      "title": "BDFM: Foundation Model for Segmentation and Classification Tasks of Brain Diseases",
+      "authors": [
+        "J. Zhang",
+        "C. Xu",
+        "H. Zhong",
+        "Y. Cao",
+        "L. Zhao"
+      ],
+      "self_index": 3,
+      "venue": "IEEE Transactions on Biomedical Engineering",
+      "venue_short": "IEEE TBME",
+      "details": "73(7), 2560–2571",
+      "type": "journal",
+      "year": 2026,
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1109/TBME.2025.3637146"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/zzzjjj98/BDFM"
+        }
+      ]
+    },
+    {
+      "id": "icbbe-2026-gaussian",
+      "title": "Compact and Physics-Aware 3D Gaussian Splatting for Medical Imaging",
+      "authors": [
+        "Y. Liu",
+        "Y. Cao",
+        "Y. Liu",
+        "Z. Yang",
+        "L. Zhao"
+      ],
+      "self_index": 1,
+      "venue": "International Conference on Biomedicine and Bioinformatics Engineering (ICBBE)",
+      "venue_short": "ICBBE",
+      "details": "Nanchang, China, pp. 79–84",
+      "type": "conference",
+      "year": 2026,
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1145/3822183.3822197"
+        }
+      ]
+    },
+    {
+      "id": "cgf-2025-denoising",
+      "title": "Real-time Neural Denoising for Volume Rendering Using Dual-Input Feature Fusion Network",
+      "authors": [
+        "C. Xu",
+        "X. Xu",
+        "J. Zhang",
+        "Y. Liu",
+        "Y. Cao",
+        "L. Zhao"
+      ],
+      "self_index": 4,
+      "venue": "Computer Graphics Forum",
+      "venue_short": "Computer Graphics Forum",
+      "details": "44(6), e70276",
+      "type": "journal",
+      "year": 2025,
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1111/cgf.70276"
+        }
+      ]
+    },
+    {
+      "id": "jimaging-2025-volume",
+      "title": "Efficient Multi-Material Volume Rendering for Realistic Visualization with Complex Transfer Functions",
+      "authors": [
+        "C. Xu",
+        "X. Xu",
+        "J. Zhang",
+        "Y. Cao",
+        "L. Zhao"
+      ],
+      "self_index": 3,
+      "venue": "Journal of Imaging",
+      "venue_short": "J. Imaging",
+      "details": "11(6), 193",
+      "type": "journal",
+      "year": 2025,
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.3390/jimaging11060193"
+        }
+      ]
+    },
+    {
+      "id": "npj-2021-rct",
+      "title": "Clinical impact and quality of randomized controlled trials involving interventions evaluating artificial intelligence prediction tools: a systematic review",
+      "authors": [
+        "Q. Zhou",
+        "Z.-H. Chen",
+        "Y. Cao",
+        "S. Peng"
+      ],
+      "self_index": 2,
+      "venue": "npj Digital Medicine",
+      "venue_short": "npj Digital Medicine",
+      "details": "4, 154",
+      "type": "journal",
+      "year": 2021,
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1038/s41746-021-00524-2"
+        }
+      ]
+    },
+    {
+      "id": "eurradiol-2021-icc",
+      "title": "Radiomics using CT images for preoperative prediction of futile resection in intrahepatic cholangiocarcinoma",
+      "authors": [
+        "H. Chu",
+        "Z. Liu",
+        "W. Liang",
+        "Q. Zhou",
+        "Y. Zhang",
+        "K. Lei",
+        "M. Tang",
+        "Y. Cao",
+        "S. Chen",
+        "S. Peng",
+        "M. Kuang"
+      ],
+      "self_index": 7,
+      "venue": "European Radiology",
+      "venue_short": "European Radiology",
+      "details": "",
+      "type": "journal",
+      "year": 2021,
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1007/s00330-020-07250-5"
+        }
+      ]
+    },
+    {
+      "id": "eclinmed-2019-design",
+      "title": "Optimizing the study design of clinical trials to identify the efficacy of artificial intelligence tools in clinical practices",
+      "authors": [
+        "Q. Zhou",
+        "Y. Cao",
+        "Z. Chen"
+      ],
+      "self_index": 1,
+      "venue": "EClinicalMedicine",
+      "venue_short": "EClinicalMedicine",
+      "details": "16, 10–11",
+      "type": "journal",
+      "year": 2019,
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1016/j.eclinm.2019.09.016"
+        }
+      ]
+    },
+    {
+      "id": "ejnmmi-2019-criteria",
+      "title": "Lack of evidence and criteria to evaluate artificial intelligence and radiomics tools to be implemented in clinical settings",
+      "authors": [
+        "Q. Zhou",
+        "Y. Cao",
+        "Z. Chen"
+      ],
+      "self_index": 1,
+      "venue": "European Journal of Nuclear Medicine and Molecular Imaging",
+      "venue_short": "EJNMMI",
+      "details": "46, 2812–2813",
+      "type": "journal",
+      "year": 2019,
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1007/s00259-019-04493-3"
+        }
+      ]
+    }
+  ]
+}

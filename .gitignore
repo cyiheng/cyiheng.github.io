@@ -1,0 +1,17 @@
+# Local build and editor artefacts
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+dist/
+.draft/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Private material must never enter the public website repository
+private/
+source-docs/
+*.private
+*.private.*

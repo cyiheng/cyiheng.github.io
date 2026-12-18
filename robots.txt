@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cyiheng.github.io/sitemap.xml

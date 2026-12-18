@@ -1,0 +1,53 @@
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Assistant Professor · Xi'an Jiaotong-Liverpool University</p>
+      <h1>{{name}}</h1>
+      <p class="hero-lede">{{bio_short}}</p>
+      <div class="hero-actions">{{hero_actions}}</div>
+      <div class="hero-links">{{hero_links}}</div>
+    </div>
+    <aside class="hero-visual" aria-label="At a glance">
+      {{identity_card}}
+    </aside>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="section-label">Research focus</p>
+        <h2 class="section-title">Generative AI and machine learning for medical imaging</h2>
+      </div>
+      <a class="section-link" href="{{prefix}}pages/research.html">Research <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="research-grid">{{research_cards}}</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="section-label">Selected publications</p>
+        <h2 class="section-title">Recent first-author work</h2>
+      </div>
+      <a class="section-link" href="{{prefix}}pages/publications.html">All publications <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="selected-pubs">{{selected_pubs}}</div>
+  </div>
+</section>
+
+<section class="section section-tight">
+  <div class="container">
+    <div class="cta-panel">
+      <div>
+        <p class="section-label">Contact</p>
+        <h2 class="section-title">Get in touch</h2>
+        <p class="section-note">For research inquiries and collaborations, email is the best way to reach me.</p>
+      </div>
+      <a class="button button-primary" href="mailto:{{email}}">Email me</a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,42 @@
+{
+  "last_updated": "December 2026",
+  "areas": [
+    "Programming",
+    "Operational research",
+    "Optimisation",
+    "Graduate mentoring"
+  ],
+  "entries": [
+    {
+      "role": "Course teaching",
+      "institution": "Université de Bretagne Occidentale",
+      "courses": [
+        "Algorithms and Programming",
+        "Introduction to Programming"
+      ],
+      "level": "Undergraduate",
+      "hours": "64 hours",
+      "period": "2022–2023"
+    },
+    {
+      "role": "Course teaching",
+      "institution": "École Nationale d'Ingénieurs de Brest",
+      "courses": [
+        "Operational Research"
+      ],
+      "level": "Graduate level",
+      "hours": "32 hours",
+      "period": "2022–2023"
+    },
+    {
+      "role": "Co-mentoring",
+      "institution": "Suzhou Institute of Biomedical Engineering and Technology, Chinese Academy of Sciences",
+      "courses": [
+        "Master's and PhD student co-mentoring"
+      ],
+      "level": "Graduate",
+      "hours": "",
+      "period": "2025–Present"
+    }
+  ]
+}
